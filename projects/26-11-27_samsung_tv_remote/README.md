@@ -1,11 +1,11 @@
 # Samsung-TV finden und fernsteuern
 
-Kleines C#-Konsolenprogramm (.NET 8), das einen Samsung-Smart-TV (Tizen, ca. ab Baujahr 2016)
+Kleines C#-Konsolenprogramm (.NET 6 oder neuer), das einen Samsung-Smart-TV (Tizen, ca. ab Baujahr 2016)
 im Heimnetz findet und ihn vom PC aus steuert.
 
 ## Voraussetzungen
 
-- .NET 8 SDK: https://dotnet.microsoft.com/download
+- .NET SDK 6 oder neuer: https://dotnet.microsoft.com/download
 - PC und TV im selben Netz, TV eingeschaltet
 - Am TV: Einstellungen → Allgemein → Externe Geräteverwaltung → Geräteverbindungs-Manager → Zugriff erlauben
 

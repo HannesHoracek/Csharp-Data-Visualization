@@ -123,22 +123,23 @@ return 0;
 
 static void PrintHelp()
 {
-    Console.WriteLine("""
-
-    Befehle:
-      laut / leise / stumm        Lautstärke
-      hoch / runter / links / rechts / ok / zurück / home / menü
-      kanal+ / kanal- / 1 / 23 / 101   Sender wechseln
-      quelle / hdmi                Eingang wechseln
-      aus                          TV ausschalten
-      apps                         installierte Apps auflisten
-      app <AppId>                  App starten (IDs siehe "apps")
-      text <Text>                  Text in ein offenes Eingabefeld tippen
-      KEY_...                      beliebige Samsung-Taste, z. B. KEY_PLAY
-      info                         Geräteinformationen
-      q                            beenden
-
-    """);
+    Console.WriteLine(string.Join(Environment.NewLine, new[]
+    {
+        "",
+        "Befehle:",
+        "  laut / leise / stumm        Lautstärke",
+        "  hoch / runter / links / rechts / ok / zurück / home / menü",
+        "  kanal+ / kanal- / 1 / 23 / 101   Sender wechseln",
+        "  quelle / hdmi                Eingang wechseln",
+        "  aus                          TV ausschalten",
+        "  apps                         installierte Apps auflisten",
+        "  app <AppId>                  App starten (IDs siehe \"apps\")",
+        "  text <Text>                  Text in ein offenes Eingabefeld tippen",
+        "  KEY_...                      beliebige Samsung-Taste, z. B. KEY_PLAY",
+        "  info                         Geräteinformationen",
+        "  q                            beenden",
+        "",
+    }));
 }
 
 public partial class Program
